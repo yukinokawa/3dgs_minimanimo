@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large 3DGS training artifacts
+*.ply
+*.pth
+*.pt
+*.ckpt
+events.out.tfevents.*
+
+# Datasets
+data/
+dataset/
+datasets/
+
+# Temporary files
+tmp/
+temp/
+logs/

@@ -1,0 +1,26 @@
+{
+  "repo_dir": "third_party/gaussian-splatting",
+  "dataset_path": "/Users/rmflsvheh/Documents/tandt_db/tandt/truck",
+  "images_subdir": "images",
+  "model_path": "/Users/rmflsvheh/Documents/Codex/2026-04-27/files-mentioned-by-the-user-3dgs/outputs/truck_hybrid_run1",
+  "render_train": false,
+  "render_test": true,
+  "run_metrics": true,
+  "python_executable": "python3",
+  "train": {
+    "iterations": 7000,
+    "test_iterations": [7000],
+    "save_iterations": [7000],
+    "densify_from_iter": 500,
+    "densify_until_iter": 7000,
+    "densification_interval": 100,
+    "densify_grad_threshold": 0.0005,
+    "densify_grad_threshold_final": 0.0002,
+    "densify_schedule": "linear",
+    "opacity_reg": 0.0001,
+    "scale_reg": 0.0001,
+    "eval_mode": true,
+    "disable_viewer": true,
+    "quiet": false
+  }
+}
