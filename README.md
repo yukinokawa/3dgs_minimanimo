@@ -1,4 +1,4 @@
-# 3D Gaussian Splatting 실험 파이프라인
+# 3D Gaussian Splatting 파이프라인
 
 > 여러 각도에서 찍은 사진으로 장면을 복원하고, 학습에 쓰지 않은 시점의 이미지를 만듭니다.
 
