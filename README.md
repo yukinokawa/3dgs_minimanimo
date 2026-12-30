@@ -1,6 +1,6 @@
 # 3D Gaussian Splatting 파이프라인
 
-> 여러 각도에서 찍은 사진으로 장면을 복원하고, 학습에 쓰지 않은 시점의 이미지를 만듭니다.
+> 여러 각도에서 찍은 사진으로 장면을 복원하고, 새로운 시점의 이미지를 만듭니다.
 
 공식 [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting)(3DGS) 코드에 학습 옵션 4개를 추가하고, 데이터 검증부터 학습, 렌더링, 평가까지 이어지는 실험 과정을 만든 팀 프로젝트입니다. 공개 데이터셋의 `truck` 장면을 3분가량 학습해 PSNR 23.10 dB를 얻었습니다.
 
